@@ -1,370 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-12-16T03:31:05+00:00",
-      "results": {
-        "archive": {
-          "error": "ValueError: archive frame component missing",
-          "ms": 353,
-          "ok": false,
-          "retried": false,
-          "status": 200,
-          "url": "https://www.met.ie/latest-reports/recent-rainfall-radar/24-hour-rainfall-radar"
-        },
-        "archive-image": {
-          "error": "Dependency: archive image list unavailable",
-          "ms": null,
-          "ok": false,
-          "status": null,
-          "url": ""
-        },
-        "national": {
-          "error": null,
-          "ms": 186,
-          "ok": true,
-          "retried": false,
-          "status": 200,
-          "url": "https://www.met.ie/Open_Data/json/National.json"
-        },
-        "observations": {
-          "error": null,
-          "ms": 183,
-          "ok": true,
-          "retried": false,
-          "status": 200,
-          "url": "https://www.met.ie/Open_Data/xml/obs_present.xml"
-        },
-        "outlook": {
-          "error": null,
-          "ms": 251,
-          "ok": true,
-          "retried": false,
-          "status": 200,
-          "url": "https://www.met.ie/Open_Data/json/Outlook.json"
-        },
-        "point": {
-          "error": null,
-          "ms": 772,
-          "ok": true,
-          "retried": false,
-          "status": 200,
-          "url": "http://openaccess.pf.api.met.ie/metno-wdb2ts/locationforecast?lat=53.3498&long=-6.2603"
-        },
-        "rainfall": {
-          "error": null,
-          "ms": 396,
-          "ok": true,
-          "retried": false,
-          "status": 200,
-          "url": "https://gdal.met.ie/api/maps/rainfall"
-        },
-        "rainfall-tile": {
-          "error": null,
-          "ms": 114,
-          "ok": true,
-          "retried": false,
-          "status": 200,
-          "url": "https://gdal.met.ie/api/maps/rainfall/202612231200/30/21/6/1797368015"
-        },
-        "regional-connacht": {
-          "error": null,
-          "ms": 21,
-          "ok": true,
-          "retried": false,
-          "status": 200,
-          "url": "https://www.met.ie/Open_Data/json/Connacht.json"
-        },
-        "regional-dublin": {
-          "error": null,
-          "ms": 93,
-          "ok": true,
-          "retried": false,
-          "status": 200,
-          "url": "https://www.met.ie/Open_Data/json/Dublin.json"
-        },
-        "regional-leinster": {
-          "error": null,
-          "ms": 18,
-          "ok": true,
-          "retried": false,
-          "status": 200,
-          "url": "https://www.met.ie/Open_Data/json/Leinster.json"
-        },
-        "regional-munster": {
-          "error": null,
-          "ms": 28,
-          "ok": true,
-          "retried": false,
-          "status": 200,
-          "url": "https://www.met.ie/Open_Data/json/Munster.json"
-        },
-        "regional-ulster": {
-          "error": null,
-          "ms": 18,
-          "ok": true,
-          "retried": false,
-          "status": 200,
-          "url": "https://www.met.ie/Open_Data/json/Ulster.json"
-        },
-        "supplement-connacht": {
-          "error": null,
-          "ms": 94,
-          "ok": true,
-          "retried": false,
-          "status": 200,
-          "url": "https://www.met.ie/Open_Data/xml/xConnacht.xml"
-        },
-        "supplement-leinster": {
-          "error": null,
-          "ms": 152,
-          "ok": true,
-          "retried": false,
-          "status": 200,
-          "url": "https://www.met.ie/Open_Data/xml/xLeinster.xml"
-        },
-        "supplement-munster": {
-          "error": null,
-          "ms": 90,
-          "ok": true,
-          "retried": false,
-          "status": 200,
-          "url": "https://www.met.ie/Open_Data/xml/xMunster.xml"
-        },
-        "supplement-ulster": {
-          "error": null,
-          "ms": 103,
-          "ok": true,
-          "retried": false,
-          "status": 200,
-          "url": "https://www.met.ie/Open_Data/xml/xUlster.xml"
-        },
-        "tonight": {
-          "error": null,
-          "ms": 319,
-          "ok": true,
-          "retried": false,
-          "status": 200,
-          "url": "https://www.met.ie/Open_Data/xml/web-3Dayforecast.xml"
-        },
-        "warning-ei01": {
-          "error": "HTTP 404",
-          "ms": 239,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI01.json"
-        },
-        "warning-ei02": {
-          "error": "HTTP 404",
-          "ms": 258,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI02.json"
-        },
-        "warning-ei03": {
-          "error": "HTTP 404",
-          "ms": 174,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI03.json"
-        },
-        "warning-ei04": {
-          "error": "HTTP 404",
-          "ms": 194,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI04.json"
-        },
-        "warning-ei06": {
-          "error": "HTTP 404",
-          "ms": 172,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI06.json"
-        },
-        "warning-ei07": {
-          "error": "HTTP 404",
-          "ms": 178,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI07.json"
-        },
-        "warning-ei10": {
-          "error": "HTTP 404",
-          "ms": 254,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI10.json"
-        },
-        "warning-ei11": {
-          "error": "HTTP 404",
-          "ms": 244,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI11.json"
-        },
-        "warning-ei12": {
-          "error": "HTTP 404",
-          "ms": 242,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI12.json"
-        },
-        "warning-ei13": {
-          "error": "HTTP 404",
-          "ms": 239,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI13.json"
-        },
-        "warning-ei14": {
-          "error": "HTTP 404",
-          "ms": 176,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI14.json"
-        },
-        "warning-ei15": {
-          "error": "HTTP 404",
-          "ms": 177,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI15.json"
-        },
-        "warning-ei16": {
-          "error": "HTTP 404",
-          "ms": 179,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI16.json"
-        },
-        "warning-ei18": {
-          "error": "HTTP 404",
-          "ms": 178,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI18.json"
-        },
-        "warning-ei19": {
-          "error": "HTTP 404",
-          "ms": 219,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI19.json"
-        },
-        "warning-ei20": {
-          "error": "HTTP 404",
-          "ms": 180,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI20.json"
-        },
-        "warning-ei21": {
-          "error": "HTTP 404",
-          "ms": 228,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI21.json"
-        },
-        "warning-ei22": {
-          "error": "HTTP 404",
-          "ms": 177,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI22.json"
-        },
-        "warning-ei23": {
-          "error": "HTTP 404",
-          "ms": 185,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI23.json"
-        },
-        "warning-ei24": {
-          "error": "HTTP 404",
-          "ms": 176,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI24.json"
-        },
-        "warning-ei25": {
-          "error": "HTTP 404",
-          "ms": 181,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI25.json"
-        },
-        "warning-ei26": {
-          "error": "HTTP 404",
-          "ms": 180,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI26.json"
-        },
-        "warning-ei27": {
-          "error": "HTTP 404",
-          "ms": 185,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI27.json"
-        },
-        "warning-ei29": {
-          "error": "HTTP 404",
-          "ms": 181,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI29.json"
-        },
-        "warning-ei30": {
-          "error": "HTTP 404",
-          "ms": 173,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI30.json"
-        },
-        "warning-ei31": {
-          "error": "HTTP 404",
-          "ms": 204,
-          "ok": false,
-          "retried": true,
-          "status": 404,
-          "url": "https://www.met.ie/Open_Data/json/warning_EI31.json"
-        },
-        "warnings-inland": {
-          "error": null,
-          "ms": 12,
-          "ok": true,
-          "retried": false,
-          "status": 200,
-          "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json"
-        }
-      }
-    },
-    {
       "at": "2026-12-16T18:41:53+00:00",
       "results": {
         "archive": {
@@ -7279,8 +6915,372 @@
           "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json"
         }
       }
+    },
+    {
+      "at": "2026-12-25T23:44:36+00:00",
+      "results": {
+        "archive": {
+          "error": "ValueError: archive frame component missing",
+          "ms": 343,
+          "ok": false,
+          "retried": false,
+          "status": 200,
+          "url": "https://www.met.ie/latest-reports/recent-rainfall-radar/24-hour-rainfall-radar"
+        },
+        "archive-image": {
+          "error": "Dependency: archive image list unavailable",
+          "ms": null,
+          "ok": false,
+          "status": null,
+          "url": ""
+        },
+        "national": {
+          "error": null,
+          "ms": 421,
+          "ok": true,
+          "retried": false,
+          "status": 200,
+          "url": "https://www.met.ie/Open_Data/json/National.json"
+        },
+        "observations": {
+          "error": null,
+          "ms": 412,
+          "ok": true,
+          "retried": false,
+          "status": 200,
+          "url": "https://www.met.ie/Open_Data/xml/obs_present.xml"
+        },
+        "outlook": {
+          "error": null,
+          "ms": 417,
+          "ok": true,
+          "retried": false,
+          "status": 200,
+          "url": "https://www.met.ie/Open_Data/json/Outlook.json"
+        },
+        "point": {
+          "error": null,
+          "ms": 1238,
+          "ok": true,
+          "retried": false,
+          "status": 200,
+          "url": "http://openaccess.pf.api.met.ie/metno-wdb2ts/locationforecast?lat=53.3498&long=-6.2603"
+        },
+        "rainfall": {
+          "error": null,
+          "ms": 531,
+          "ok": true,
+          "retried": false,
+          "status": 200,
+          "url": "https://gdal.met.ie/api/maps/rainfall"
+        },
+        "rainfall-tile": {
+          "error": null,
+          "ms": 232,
+          "ok": true,
+          "retried": false,
+          "status": 200,
+          "url": "https://gdal.met.ie/api/maps/rainfall/202701021200/30/21/6/1798230687"
+        },
+        "regional-connacht": {
+          "error": null,
+          "ms": 209,
+          "ok": true,
+          "retried": false,
+          "status": 200,
+          "url": "https://www.met.ie/Open_Data/json/Connacht.json"
+        },
+        "regional-dublin": {
+          "error": null,
+          "ms": 135,
+          "ok": true,
+          "retried": false,
+          "status": 200,
+          "url": "https://www.met.ie/Open_Data/json/Dublin.json"
+        },
+        "regional-leinster": {
+          "error": null,
+          "ms": 135,
+          "ok": true,
+          "retried": false,
+          "status": 200,
+          "url": "https://www.met.ie/Open_Data/json/Leinster.json"
+        },
+        "regional-munster": {
+          "error": null,
+          "ms": 127,
+          "ok": true,
+          "retried": false,
+          "status": 200,
+          "url": "https://www.met.ie/Open_Data/json/Munster.json"
+        },
+        "regional-ulster": {
+          "error": null,
+          "ms": 219,
+          "ok": true,
+          "retried": false,
+          "status": 200,
+          "url": "https://www.met.ie/Open_Data/json/Ulster.json"
+        },
+        "supplement-connacht": {
+          "error": null,
+          "ms": 147,
+          "ok": true,
+          "retried": false,
+          "status": 200,
+          "url": "https://www.met.ie/Open_Data/xml/xConnacht.xml"
+        },
+        "supplement-leinster": {
+          "error": null,
+          "ms": 132,
+          "ok": true,
+          "retried": false,
+          "status": 200,
+          "url": "https://www.met.ie/Open_Data/xml/xLeinster.xml"
+        },
+        "supplement-munster": {
+          "error": null,
+          "ms": 238,
+          "ok": true,
+          "retried": false,
+          "status": 200,
+          "url": "https://www.met.ie/Open_Data/xml/xMunster.xml"
+        },
+        "supplement-ulster": {
+          "error": null,
+          "ms": 211,
+          "ok": true,
+          "retried": false,
+          "status": 200,
+          "url": "https://www.met.ie/Open_Data/xml/xUlster.xml"
+        },
+        "tonight": {
+          "error": null,
+          "ms": 508,
+          "ok": true,
+          "retried": false,
+          "status": 200,
+          "url": "https://www.met.ie/Open_Data/xml/web-3Dayforecast.xml"
+        },
+        "warning-ei01": {
+          "error": "HTTP 404",
+          "ms": 264,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI01.json"
+        },
+        "warning-ei02": {
+          "error": "HTTP 404",
+          "ms": 349,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI02.json"
+        },
+        "warning-ei03": {
+          "error": "HTTP 404",
+          "ms": 267,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI03.json"
+        },
+        "warning-ei04": {
+          "error": "HTTP 404",
+          "ms": 274,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI04.json"
+        },
+        "warning-ei06": {
+          "error": "HTTP 404",
+          "ms": 263,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI06.json"
+        },
+        "warning-ei07": {
+          "error": "HTTP 404",
+          "ms": 287,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI07.json"
+        },
+        "warning-ei10": {
+          "error": "HTTP 404",
+          "ms": 259,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI10.json"
+        },
+        "warning-ei11": {
+          "error": "HTTP 404",
+          "ms": 314,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI11.json"
+        },
+        "warning-ei12": {
+          "error": "HTTP 404",
+          "ms": 270,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI12.json"
+        },
+        "warning-ei13": {
+          "error": "HTTP 404",
+          "ms": 264,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI13.json"
+        },
+        "warning-ei14": {
+          "error": "HTTP 404",
+          "ms": 356,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI14.json"
+        },
+        "warning-ei15": {
+          "error": "HTTP 404",
+          "ms": 266,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI15.json"
+        },
+        "warning-ei16": {
+          "error": "HTTP 404",
+          "ms": 269,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI16.json"
+        },
+        "warning-ei18": {
+          "error": "HTTP 404",
+          "ms": 259,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI18.json"
+        },
+        "warning-ei19": {
+          "error": "HTTP 404",
+          "ms": 346,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI19.json"
+        },
+        "warning-ei20": {
+          "error": "HTTP 404",
+          "ms": 265,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI20.json"
+        },
+        "warning-ei21": {
+          "error": "HTTP 404",
+          "ms": 267,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI21.json"
+        },
+        "warning-ei22": {
+          "error": "HTTP 404",
+          "ms": 341,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI22.json"
+        },
+        "warning-ei23": {
+          "error": "HTTP 404",
+          "ms": 272,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI23.json"
+        },
+        "warning-ei24": {
+          "error": "HTTP 404",
+          "ms": 273,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI24.json"
+        },
+        "warning-ei25": {
+          "error": "HTTP 404",
+          "ms": 265,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI25.json"
+        },
+        "warning-ei26": {
+          "error": "HTTP 404",
+          "ms": 267,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI26.json"
+        },
+        "warning-ei27": {
+          "error": "HTTP 404",
+          "ms": 273,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI27.json"
+        },
+        "warning-ei29": {
+          "error": "HTTP 404",
+          "ms": 350,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI29.json"
+        },
+        "warning-ei30": {
+          "error": "HTTP 404",
+          "ms": 252,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI30.json"
+        },
+        "warning-ei31": {
+          "error": "HTTP 404",
+          "ms": 277,
+          "ok": false,
+          "retried": true,
+          "status": 404,
+          "url": "https://www.met.ie/Open_Data/json/warning_EI31.json"
+        },
+        "warnings-inland": {
+          "error": null,
+          "ms": 42,
+          "ok": true,
+          "retried": false,
+          "status": 200,
+          "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json"
+        }
+      }
     }
   ],
-  "updated_at": "2026-12-25T15:30:37+00:00",
+  "updated_at": "2026-12-25T23:44:36+00:00",
   "version": 1
 }
